@@ -2,7 +2,7 @@ Welcome to the azure-rtos wiki!
 
 * Stable release is here: https://github.com/azure-rtos/samples
 * This repo is referred from e2 studio.
-  * This repo includes some git submodules for bundle whole of azure-rtos related modules (ThreadX/NetX/etc).
+  * This repo includes some git submodules for bundling whole of azure-rtos related modules (ThreadX/NetX/etc).
     * e2 studio can download from this repo, and user can download tested (tagged) version from release tag.
 
 # Release tags
